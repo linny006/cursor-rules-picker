@@ -1,0 +1,34 @@
+{
+  "name": "cursor-rules-picker",
+  "version": "0.1.0",
+  "description": "Pick + install a high-quality .cursorrules / .cursor/rules for your project. Data refreshed every 15 minutes from public GitHub repos.",
+  "bin": {
+    "cursor-rules-picker": "index.js"
+  },
+  "main": "index.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "cursor",
+    "cursor-ai",
+    "cursor-rules",
+    "cursorrules",
+    "ai-coding",
+    "ai-coding-rules",
+    "cursor-ide",
+    "developer-tools",
+    "ai-development",
+    "cli"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/linny006/cursor-rules-picker.git"
+  },
+  "homepage": "https://github.com/linny006/cursor-rules-picker",
+  "license": "MIT",
+  "author": "linny006"
+}
