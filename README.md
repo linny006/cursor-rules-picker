@@ -5,6 +5,13 @@ SEO: cursor rules, cursor ai rules, cursorrules, cursor ide rules, ai coding rul
 
 # cursor-rules-picker
 
+> ⚠️ **Experimental — not recommended for daily use yet.** Recommendation quality currently
+> depends on an auto-indexed feed that does not yet surface the canonical, high-quality rule sets.
+> For the best `.cursorrules` today, use
+> **[PatrickJS/awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules)** or
+> **[cursor.directory](https://cursor.directory)**. This tool is being reworked around a curated
+> index — watch the repo for updates.
+
 > Pick + install a high-quality `.cursorrules` (or `.cursor/rules/*.mdc`) for your project in one command. Backed by [linny006/cursor-rules-live](https://github.com/linny006/cursor-rules-live) — refreshed every 15 minutes from public GitHub repos.
 
 [![Stars](https://img.shields.io/github/stars/linny006/cursor-rules-picker?style=for-the-badge&logo=github)](https://github.com/linny006/cursor-rules-picker/stargazers)
